@@ -13,13 +13,13 @@ dus wachten voor het interview.
 Nope.
 
 ## Rick
-**Wat heb je sinds de vorige stand-up gedaan?**
+**Wat heb je sinds de vorige stand-up gedaan?**<br>
 Ik heb gewerkt aan de individuele vragen en aan met mijn collega's ideeen uitgewisseld
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?**<br>
 Ik ga verder werken aan mijn wordsjabloon voor het document
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**<br>
 Nee
 
 ## Naam
