@@ -1,7 +1,6 @@
 # Daily Standup
 
-## Naam<br>
-Momand
+## Naam Momand
 
 **Wat heb je sinds de vorige stand-up gedaan?**<br>
 niks want we hadden geen stand-up
