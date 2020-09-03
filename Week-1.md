@@ -6,8 +6,8 @@
 niks want we hadden geen stand-up
 
 **Wat ga je vandaag doen?**<br>
-ik heb al alle vragen gemaakt en in het sjabloon gezet
-wachten voor een interview
+ik heb al alle vragen gemaakt en in het sjabloon gezet,<br>
+dus wachten voor het interview.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**<br>
 nope
