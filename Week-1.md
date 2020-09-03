@@ -12,12 +12,15 @@ dus wachten voor het interview.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**<br>
 Nope.
 
-## Naam
+## Rick
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik heb gewerkt aan de individuele vragen en aan met mijn collega's ideeen uitgewisseld
 
 **Wat ga je vandaag doen?**
+Ik ga verder werken aan mijn wordsjabloon voor het document
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
