@@ -1,7 +1,7 @@
 # Dinsdag
 # Momand
 **Wat heb je sinds de vorige stand-up gedaan?**<br>
-Bragen en sjabloon afgemaakt
+Vragen en sjabloon afgemaakt
 
 **Wat ga je vandaag doen?**<br>
 Behoefte analyse afmaken
