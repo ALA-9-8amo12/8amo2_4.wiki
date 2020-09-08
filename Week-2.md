@@ -1,10 +1,13 @@
 # Dinsdag
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Momand
+**Wat heb je sinds de vorige stand-up gedaan? **<br>
+Bragen en sjabloon afgemaakt
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen? **<br>
+Behoefte analyse afmaken
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**<br>
+Geen
 
 
 # Naam
