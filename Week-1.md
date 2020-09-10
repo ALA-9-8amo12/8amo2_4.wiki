@@ -22,9 +22,12 @@ Ik ga verder werken aan mijn wordsjabloon voor het document
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**<br>
 Nee
 
-## Naam
+## Job
 **Wat heb je sinds de vorige stand-up gedaan?**
+Overlegt met mijn projectgroep over de vragen die we de klant gaan stellen.
 
 **Wat ga je vandaag doen?**
+Ik ga mijn wordsjabloon en vragenlijst afmaken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee.
