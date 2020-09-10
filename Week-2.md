@@ -30,8 +30,8 @@ De behoefteanalyse maken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**<br/>
 Nee.
 
-Donderdag
-Naam
+#Donderdag
+#Naam
 
 **Wat heb je sinds de vorige stand-up gedaan? **
 
@@ -39,7 +39,7 @@ Naam
 
 Verwacht obstakels/problemen zie je? Kan het team je helpen?
 
-Naam
+#Naam
 
 **Wat heb je sinds de vorige stand-up gedaan? **
 
@@ -47,7 +47,7 @@ Naam
 
 Verwacht obstakels/problemen zie je? Kan het team je helpen?
 
-Naam
+#Naam
 
 **Wat heb je sinds de vorige stand-up gedaan? **
 
