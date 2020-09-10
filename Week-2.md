@@ -47,10 +47,13 @@ Verwacht obstakels/problemen zie je? Kan het team je helpen?
 
 Verwacht obstakels/problemen zie je? Kan het team je helpen?
 
-# Naam
+# Rick
 
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan? ** <br>
+Ik heb mijn individuele behoefte analyse afgemaakt
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen? **<br>
+Ik ga vandaag het individuele plan van aanpak maken
 
-Verwacht obstakels/problemen zie je? Kan het team je helpen?
+Verwacht obstakels/problemen zie je? Kan het team je helpen?<br>
+Nee
