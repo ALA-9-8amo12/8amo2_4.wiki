@@ -11,18 +11,19 @@ Geen
 
 
 # Rick
-**Wat heb je sinds de vorige stand-up gedaan? **<br>
+**Wat heb je sinds de vorige stand-up gedaan?**<br>
 Ik heb met mijn groepje het interview met de klant gehad en, daarna ben ik begonnen<br>aan de individuele behoefte analyse.<br><br>
-**Wat ga je vandaag doen? **<br>
+**Wat ga je vandaag doen?**<br>
 Ik ga verder werken aan de individuele behoefte analyse.<br><br>
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**<br>
 Ik verwacht geen problemen.
 
 
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
-
-**Wat ga je vandaag doen? **
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+# Job
+**Wat heb je sinds de vorige stand-up gedaan?**<br/>
+ik heb vragenlijst en wordsjabloon afgemaakt, en de vragen gesteld aan de klant.
+**Wat ga je vandaag doen?**<br/>
+De behoefteanalyse maken.
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**<br/>
+Nee.
