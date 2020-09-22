@@ -1,11 +1,14 @@
 # Dinsdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Momand
+**Wat heb je sinds de vorige stand-up gedaan? **<br>
+documentatie
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen? **<br>
+FO maken en afmaken.
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**<br>
+ik denk geen, misschien tijds te kost
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
