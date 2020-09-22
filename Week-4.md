@@ -12,14 +12,13 @@ ik denk geen, misschien tijds te kost
 
 # Rick
 **Wat heb je sinds de vorige stand-up gedaan? **<br>
-ik heb mijn leven bestudeerd
+Bezig geweest met FO
 
 **Wat ga je vandaag doen? **<br>
-beginnen aan functioneel ontwerp, en voor de les afmaken.
+FO afronden
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**<br>
-mijn gedachte.
-
+Geen
 # Job
 **Wat heb je sinds de vorige stand-up gedaan? **<br>
 documentatie
