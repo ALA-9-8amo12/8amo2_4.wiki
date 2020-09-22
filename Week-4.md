@@ -10,19 +10,25 @@ FO maken en afmaken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**<br>
 ik denk geen, misschien tijds te kost
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Rick
+**Wat heb je sinds de vorige stand-up gedaan? **<br>
+ik heb mijn leven bestudeerd
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen? **<br>
+beginnen aan functioneel ontwerp, en voor de les afmaken.
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**<br>
+mijn gedachte.
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Job
+**Wat heb je sinds de vorige stand-up gedaan? **<br>
+documentatie
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen? **<br>
+die FO afmaken.
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**<br>
+waarschijnlijk rick..
 
 # Donderdag
 
