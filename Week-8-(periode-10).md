@@ -25,13 +25,13 @@ Ik verwacht geen obstakels.
 
 
 # Donderdag
-## Naam
+## Rick
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Ik heb wat onderzoek gedaan naar android zodat ik er makkelijker mee kan werken
 **Wat ga je vandaag doen?**
-
+Werken aan het menu
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+n.v.t
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
