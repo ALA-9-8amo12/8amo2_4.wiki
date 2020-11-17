@@ -1,10 +1,13 @@
 # Dinsdag
-## Naam
+## Job
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik heb de merge request van momand nagekeken en ik heb de layout van de home-scherm gemaakt.
 
 **Wat ga je vandaag doen?**
+Mijn changes op gitten en mijn groepje verder helpen.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen obstakels.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
