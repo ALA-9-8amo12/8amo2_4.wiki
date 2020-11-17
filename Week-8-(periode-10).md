@@ -16,15 +16,6 @@ Ik verwacht geen obstakels.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
-
-**Wat ga je vandaag doen?**
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-
-# Donderdag
 ## Rick
 **Wat heb je sinds de vorige stand-up gedaan?**
 Ik heb wat onderzoek gedaan naar android zodat ik er makkelijker mee kan werken
@@ -32,6 +23,15 @@ Ik heb wat onderzoek gedaan naar android zodat ik er makkelijker mee kan werken
 Werken aan het menu
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 n.v.t
+# Donderdag
+
+## Naam
+**Wat heb je sinds de vorige stand-up gedaan?**
+
+**Wat ga je vandaag doen?**
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
