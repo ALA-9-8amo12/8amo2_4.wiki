@@ -40,9 +40,10 @@ Nee.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Rick
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Ik heb gewerkt aan de logica van het menu 
 **Wat ga je vandaag doen?**
-
+verder werken aan persoonlijke android opdrachten
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+n.v.t
