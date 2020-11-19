@@ -25,12 +25,13 @@ Werken aan het menu
 n.v.t
 # Donderdag
 
-## Naam
+## Job
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Rick geholpen met de logica van de homeactivity.
 **Wat ga je vandaag doen?**
-
+Wij hebben alles voor deze week gedaan.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee.
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
